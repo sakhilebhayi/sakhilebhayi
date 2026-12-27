@@ -31,7 +31,7 @@ I engineer intelligence systems that turn fragmented operational data into confi
 
 ## About
 
-My career spans both mining applications and modern software architecture. That dual fluency is the whole point: I don't build software *about* mining — I engineer the systems mining runs on, then architect the intelligence layer that learns from them.
+My career spans both cloud applications and modern software architecture. That dual fluency is the whole point: I don't build software *about* mining — I engineer the systems mining runs on, then architect the intelligence layer that learns from them.
 
 The mines I worked for taught me what operational truth looks like. Software engineering taught me how to scale it. AI is how I multiply it.
 
@@ -50,12 +50,6 @@ The mines I worked for taught me what operational truth looks like. Software eng
 ---
 
 ## Flagship Work
-
-### Mines — Mining Fleet Intelligence Platform
-
-Live fleet monitoring, production tracking, dispatch, machine telemetry, shift intelligence, and AI insights — engineered by someone who has lived the problem it solves.
-
-[mines.infodot.co.za](https://mines.infodot.co.za)
 
 ### Dot.Brain — The Intelligence Layer
 
